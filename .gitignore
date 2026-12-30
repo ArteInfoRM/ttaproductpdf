@@ -29,3 +29,5 @@ Thumbs.db
 /views/img/header-logo.*
 
 /dist/
+
+/config*.xml
